@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name" translatable="false">Calculator Vault</string>
+    <string name="app_tagline">La tua privacy, protetta</string>
+    <string name="version_info">Versione 1.0.0</string>
+    <string name="app_logo">Logo dell\'app</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Benvenuto in Calculator Vault</string>
+    <string name="onboarding_desc_1">Nascondi le tue foto, i tuoi video e i tuoi file privati dietro un\'interfaccia calcolatrice funzionante</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_2">Sicurezza di livello militare</string>
+    <string name="onboarding_desc_2">I tuoi file sono crittografati con crittografia AES-256, garantendo la massima sicurezza</string>
+
+    <string name="onboarding_title_3">Mascherato da calcolatrice</string>
+    <string name="onboarding_desc_3">Nessuno sospetterà che sia una cassaforte. Funziona anche come una vera calcolatrice!</string>
+
+    <string name="onboarding_title_4">Privacy completa</string>
+    <string name="onboarding_desc_4">Scatta foto, blocca file e mantieni tutto privato con protezione PIN o impronta digitale</string>
+
+    <string name="btn_next">Avanti</string>
+    <string name="btn_skip">Salta</string>
+    <string name="btn_get_started">Inizia</string>
+
+    <!-- PIN Setup -->
+    <string name="setup_pin_title">Crea il tuo PIN</string>
+    <string name="setup_pin_subtitle">Scegli un PIN di 4 cifre per proteggere la tua cassaforte</string>
+    <string name="confirm_pin_title">Conferma il tuo PIN</string>
+    <string name="confirm_pin_subtitle">Inserisci di nuovo il tuo PIN per confermare</string>
+    <string name="pin_mismatch">I PIN non corrispondono. Riprova.</string>
+    <string name="pin_created_success">PIN creato con successo!</string>
+    <string name="enter_pin">Inserisci PIN</string>
+    <string name="enter_pin_to_unlock">Inserisci PIN per sbloccare</string>
+
+    <!-- Calculator -->
+    <string name="calculator_hint">Modalità calcolatrice - Inserisci il codice segreto per accedere alla cassaforte</string>
+
+    <!-- Vault Home -->
+    <string name="vault_title">La mia cassaforte</string>
+    <string name="no_files">Nessun file nella cassaforte</string>
+    <string name="no_files_desc">Tocca + per aggiungere foto o video</string>
+    <string name="add_files">Aggiungi file</string>
+    <string name="select_images">Seleziona immagini</string>
+    <string name="select_videos">Seleziona video</string>
+    <string name="items_selected">%1$d selezionati</string>
+
+    <!-- Settings -->
+    <string name="settings">Impostazioni</string>
+    <string name="change_pin">Cambia PIN</string>
+    <string name="biometric_auth">Sblocco con impronta digitale</string>
+    <string name="auto_lock">Blocco automatico</string>
+    <string name="theme">Tema</string>
+    <string name="intruder_selfie">Selfie intruso</string>
+    <string name="about">Informazioni</string>
+    <string name="clear_cache">Svuota cache</string>
+    <string name="backup_restore">Backup e ripristino</string>
+
+    <!-- Menu Items -->
+    <string name="menu_settings">Impostazioni</string>
+    <string name="menu_select">Seleziona</string>
+    <string name="menu_sort">Ordina</string>
+    <string name="menu_search">Cerca</string>
+
+    <!-- Actions -->
+    <string name="delete">Elimina</string>
+    <string name="share">Condividi</string>
+    <string name="restore">Ripristina nella galleria</string>
+    <string name="cancel">Annulla</string>
+    <string name="ok">OK</string>
+    <string name="confirm">Conferma</string>
+
+    <!-- Dialogs -->
+    <string name="delete_confirm_title">Eliminare i file?</string>
+    <string name="delete_confirm_message">Sei sicuro di voler eliminare %1$d file?</string>
+    <string name="restore_confirm_title">Ripristinare i file?</string>
+    <string name="restore_confirm_message">I file verranno ripristinati nella tua galleria</string>
+
+    <!-- Permissions -->
+    <string name="permission_storage_required">L\'autorizzazione di archiviazione è richiesta per accedere ai file</string>
+    <string name="permission_camera_required">L\'autorizzazione della fotocamera è richiesta per il selfie intruso</string>
+
+    <!-- Messages -->
+    <string name="locking_files">Crittografia file…</string>
+    <string name="unlocking_files">Decrittografia file…</string>
+    <string name="files_locked_success">%1$d file bloccati con successo</string>
+    <string name="files_deleted_success">%1$d file eliminati con successo</string>
+    <string name="error_occurred">Si è verificato un errore. Riprova.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back_button">Indietro</string>
+    <string name="cd_menu_button">Menu</string>
+    <string name="cd_add_button">Aggiungi file</string>
+    <string name="cd_image_thumbnail">Miniatura immagine</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">Seleziona lingua</string>
+    <string name="choose_language">Scegli la tua lingua</string>
+    <string name="language_subtitle">Seleziona la tua lingua preferita per l\'app</string>
+    <string name="search_language">Cerca lingua…</string>
+    <string name="apply_language">Applica</string>
+    <string name="language_flag">Bandiera della lingua</string>
+    <string name="language_changed">Lingua cambiata con successo</string>
+    <string name="select_language_prompt">Seleziona una lingua</string>
+    <string name="select_theme">Select Theme</string>
+</resources>

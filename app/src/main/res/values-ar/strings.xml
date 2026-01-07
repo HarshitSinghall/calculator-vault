@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name" translatable="false">Calculator Vault</string>
+    <string name="app_tagline">خصوصيتك، مؤمنة</string>
+    <string name="version_info">الإصدار 1.0.0</string>
+    <string name="app_logo">شعار التطبيق</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">مرحبًا بك في Calculator Vault</string>
+    <string name="onboarding_desc_1">اخفِ صورك ومقاطع الفيديو والملفات الخاصة بك خلف واجهة آلة حاسبة عاملة</string>
+
+    <string name="onboarding_title_2">أمان من الدرجة العسكرية</string>
+    <string name="onboarding_desc_2">ملفاتك مشفرة بتشفير AES-256، مما يضمن أقصى درجات الأمان</string>
+
+    <string name="onboarding_title_3">متنكر في شكل آلة حاسبة</string>
+    <string name="onboarding_desc_3">لن يشك أحد في أنه قبو. إنه يعمل كآلة حاسبة حقيقية أيضًا!</string>
+
+    <string name="onboarding_title_4">خصوصية كاملة</string>
+    <string name="onboarding_desc_4">التقط الصور، وقفل الملفات، وحافظ على خصوصية كل شيء باستخدام رمز PIN أو حماية بصمة الإصبع</string>
+
+    <string name="btn_next">التالي</string>
+    <string name="btn_skip">تخطي</string>
+    <string name="btn_get_started">البدء</string>
+
+    <!-- PIN Setup -->
+    <string name="setup_pin_title">إنشاء رمز PIN الخاص بك</string>
+    <string name="setup_pin_subtitle">اختر رمز PIN مكونًا من 4 أرقام لتأمين خزنتك</string>
+    <string name="confirm_pin_title">تأكيد رمز PIN الخاص بك</string>
+    <string name="confirm_pin_subtitle">أدخل رمز PIN الخاص بك مرة أخرى للتأكيد</string>
+    <string name="pin_mismatch">رموز PIN غير متطابقة. الرجاء المحاولة مرة أخرى.</string>
+    <string name="pin_created_success">تم إنشاء رمز PIN بنجاح!</string>
+    <string name="enter_pin">أدخل رمز PIN</string>
+    <string name="enter_pin_to_unlock">أدخل رمز PIN لفتح القفل</string>
+
+    <!-- Calculator -->
+    <string name="calculator_hint">وضع الآلة الحاسبة - أدخل الرمز السري للوصول إلى الخزانة</string>
+
+    <!-- Vault Home -->
+    <string name="vault_title">خزنتي</string>
+    <string name="no_files">لا توجد ملفات في الخزانة</string>
+    <string name="no_files_desc">انقر على + لإضافة صور أو مقاطع فيديو</string>
+    <string name="add_files">إضافة ملفات</string>
+    <string name="select_images">تحديد الصور</string>
+    <string name="select_videos">تحديد مقاطع الفيديو</string>
+    <string name="items_selected">%1$d محدد</string>
+
+    <!-- Settings -->
+    <string name="settings">الإعدادات</string>
+    <string name="change_pin">تغيير رمز PIN</string>
+    <string name="biometric_auth">فتح بواسطة بصمة الإصبع</string>
+    <string name="auto_lock">القفل التلقائي</string>
+    <string name="theme">السمة</string>
+    <string name="intruder_selfie">صورة شخصية للمتطفل</string>
+    <string name="about">حول</string>
+    <string name="clear_cache">مسح ذاكرة التخزين المؤقت</string>
+    <string name="backup_restore">النسخ الاحتياطي والاستعادة</string>
+
+    <!-- Menu Items -->
+    <string name="menu_settings">الإعدادات</string>
+    <string name="menu_select">تحديد</string>
+    <string name="menu_sort">فرز</string>
+    <string name="menu_search">بحث</string>
+
+    <!-- Actions -->
+    <string name="delete">حذف</string>
+    <string name="share">مشاركة</string>
+    <string name="restore">استعادة إلى المعرض</string>
+    <string name="cancel">إلغاء</string>
+    <string name="ok">موافق</string>
+    <string name="confirm">تأكيد</string>
+
+    <!-- Dialogs -->
+    <string name="delete_confirm_title">حذف الملفات؟</string>
+    <string name="delete_confirm_message">هل أنت متأكد أنك تريد حذف %1$d ملف(ملفات)؟</string>
+    <string name="restore_confirm_title">استعادة الملفات؟</string>
+    <string name="restore_confirm_message">سيتم استعادة الملفات إلى معرض الصور الخاص بك</string>
+
+    <!-- Permissions -->
+    <string name="permission_storage_required">إذن التخزين مطلوب للوصول إلى الملفات</string>
+    <string name="permission_camera_required">إذن الكاميرا مطلوب لالتقاط صورة شخصية للمتطفل</string>
+
+    <!-- Messages -->
+    <string name="locking_files">تشفير الملفات…</string>
+    <string name="unlocking_files">فك تشفير الملفات…</string>
+    <string name="files_locked_success">تم قفل %1$d ملف(ملفات) بنجاح</string>
+    <string name="files_deleted_success">تم حذف %1$d ملف(ملفات) بنجاح</string>
+    <string name="error_occurred">حدث خطأ. الرجاء المحاولة مرة أخرى.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back_button">العودة</string>
+    <string name="cd_menu_button">القائمة</string>
+    <string name="cd_add_button">إضافة ملفات</string>
+    <string name="cd_image_thumbnail">صورة مصغرة</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">اختر اللغة</string>
+    <string name="choose_language">اختر لغتك</string>
+    <string name="language_subtitle">حدد لغتك المفضلة للتطبيق</string>
+    <string name="search_language">البحث عن لغة…</string>
+    <string name="apply_language">تطبيق</string>
+    <string name="language_flag">علم اللغة</string>
+    <string name="language_changed">تم تغيير اللغة بنجاح</string>
+    <string name="select_language_prompt">الرجاء تحديد لغة</string>
+    <string name="select_theme">Select Theme</string>
+</resources>

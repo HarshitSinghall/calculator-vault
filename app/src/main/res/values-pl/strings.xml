@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name" translatable="false">Calculator Vault</string>
+    <string name="app_tagline">Twoja prywatność, zabezpieczona</string>
+    <string name="version_info">Wersja 1.0.0</string>
+    <string name="app_logo">Logo aplikacji</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Witaj w Calculator Vault</string>
+    <string name="onboarding_desc_1">Ukryj swoje prywatne zdjęcia, filmy i pliki za działającym interfejsem kalkulatora</string>
+
+    <string name="onboarding_title_2">Bezpieczeństwo klasy wojskowej</string>
+    <string name="onboarding_desc_2">Twoje pliki są szyfrowane za pomocą szyfrowania AES-256, zapewniając maksymalne bezpieczeństwo</string>
+
+    <string name="onboarding_title_3">Przebrany za kalkulator</string>
+    <string name="onboarding_desc_3">Nikt nie będzie podejrzewał, że to skarbiec. Działa również jako prawdziwy kalkulator!</string>
+
+    <string name="onboarding_title_4">Pełna prywatność</string>
+    <string name="onboarding_desc_4">Rób zdjęcia, blokuj pliki i utrzymuj wszystko w prywatności dzięki ochronie PINem lub odciskiem palca</string>
+
+    <string name="btn_next">Dalej</string>
+    <string name="btn_skip">Pomiń</string>
+    <string name="btn_get_started">Rozpocznij</string>
+
+    <!-- PIN Setup -->
+    <string name="setup_pin_title">Utwórz swój PIN</string>
+    <string name="setup_pin_subtitle">Wybierz 4-cyfrowy PIN, aby zabezpieczyć swój skarbiec</string>
+    <string name="confirm_pin_title">Potwierdź swój PIN</string>
+    <string name="confirm_pin_subtitle">Wprowadź swój PIN ponownie, aby potwierdzić</string>
+    <string name="pin_mismatch">PINy nie pasują. Spróbuj ponownie.</string>
+    <string name="pin_created_success">PIN został pomyślnie utworzony!</string>
+    <string name="enter_pin">Wprowadź PIN</string>
+    <string name="enter_pin_to_unlock">Wprowadź PIN, aby odblokować</string>
+
+    <!-- Calculator -->
+    <string name="calculator_hint">Tryb kalkulatora - Wprowadź tajny kod, aby uzyskać dostęp do skarbca</string>
+
+    <!-- Vault Home -->
+    <string name="vault_title">Mój skarbiec</string>
+    <string name="no_files">Brak plików w skarbcu</string>
+    <string name="no_files_desc">Dotknij +, aby dodać zdjęcia lub filmy</string>
+    <string name="add_files">Dodaj pliki</string>
+    <string name="select_images">Wybierz obrazy</string>
+    <string name="select_videos">Wybierz filmy</string>
+    <string name="items_selected">Wybrano %1$d</string>
+
+    <!-- Settings -->
+    <string name="settings">Ustawienia</string>
+    <string name="change_pin">Zmień PIN</string>
+    <string name="biometric_auth">Odblokowanie odciskiem palca</string>
+    <string name="auto_lock">Automatyczna blokada</string>
+    <string name="theme">Motyw</string>
+    <string name="intruder_selfie">Selfie intruza</string>
+    <string name="about">O programie</string>
+    <string name="clear_cache">Wyczyść pamięć podręczną</string>
+    <string name="backup_restore">Kopia zapasowa i przywracanie</string>
+
+    <!-- Menu Items -->
+    <string name="menu_settings">Ustawienia</string>
+    <string name="menu_select">Wybierz</string>
+    <string name="menu_sort">Sortuj</string>
+    <string name="menu_search">Szukaj</string>
+
+    <!-- Actions -->
+    <string name="delete">Usuń</string>
+    <string name="share">Udostępnij</string>
+    <string name="restore">Przywróć do galerii</string>
+    <string name="cancel">Anuluj</string>
+    <string name="ok">OK</string>
+    <string name="confirm">Potwierdź</string>
+
+    <!-- Dialogs -->
+    <string name="delete_confirm_title">Usunąć pliki?</string>
+    <string name="delete_confirm_message">Czy na pewno chcesz usunąć %1$d plik(ów)?</string>
+    <string name="restore_confirm_title">Przywrócić pliki?</string>
+    <string name="restore_confirm_message">Pliki zostaną przywrócone do Twojej galerii</string>
+
+    <!-- Permissions -->
+    <string name="permission_storage_required">Wymagane jest zezwolenie na przechowywanie, aby uzyskać dostęp do plików</string>
+    <string name="permission_camera_required">Wymagane jest zezwolenie na aparat dla selfie intruza</string>
+
+    <!-- Messages -->
+    <string name="locking_files">Szyfrowanie plików…</string>
+    <string name="unlocking_files">Deszyfrowanie plików…</string>
+    <string name="files_locked_success">%1$d plik(ów) pomyślnie zablokowano</string>
+    <string name="files_deleted_success">%1$d plik(ów) pomyślnie usunięto</string>
+    <string name="error_occurred">Wystąpił błąd. Spróbuj ponownie.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back_button">Wstecz</string>
+    <string name="cd_menu_button">Menu</string>
+    <string name="cd_add_button">Dodaj pliki</string>
+    <string name="cd_image_thumbnail">Miniatura obrazu</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">Wybierz język</string>
+    <string name="choose_language">Wybierz swój język</string>
+    <string name="language_subtitle">Wybierz preferowany język dla aplikacji</string>
+    <string name="search_language">Szukaj języka…</string>
+    <string name="apply_language">Zastosuj</string>
+    <string name="language_flag">Flaga języka</string>
+    <string name="language_changed">Język został pomyślnie zmieniony</string>
+    <string name="select_language_prompt">Proszę wybrać język</string>
+    <string name="select_theme">Select Theme</string>
+</resources>

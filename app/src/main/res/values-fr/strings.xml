@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name" translatable="false">Calculator Vault</string>
+    <string name="app_tagline">Votre vie privée, sécurisée</string>
+    <string name="version_info">Version 1.0.0</string>
+    <string name="app_logo">Logo de l\'application</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Bienvenue dans Calculator Vault</string>
+    <string name="onboarding_desc_1">Cachez vos photos, vidéos et fichiers privés derrière une interface de calculatrice fonctionnelle</string>
+
+    <string name="onboarding_title_2">Sécurité de niveau militaire</string>
+    <string name="onboarding_desc_2">Vos fichiers sont chiffrés avec le chiffrement AES-256, garantissant une sécurité maximale</string>
+
+    <string name="onboarding_title_3">Déguisé en calculatrice</string>
+    <string name="onboarding_desc_3">Personne ne se doutera que c\'est un coffre-fort. Cela fonctionne aussi comme une vraie calculatrice !</string>
+
+    <string name="onboarding_title_4">Confidentialité totale</string>
+    <string name="onboarding_desc_4">Prenez des photos, verrouillez des fichiers et gardez tout privé avec une protection par code PIN ou empreinte digitale</string>
+
+    <string name="btn_next">Suivant</string>
+    <string name="btn_skip">Passer</string>
+    <string name="btn_get_started">Commencer</string>
+
+    <!-- PIN Setup -->
+    <string name="setup_pin_title">Créez votre code PIN</string>
+    <string name="setup_pin_subtitle">Choisissez un code PIN à 4 chiffres pour sécuriser votre coffre-fort</string>
+    <string name="confirm_pin_title">Confirmez votre code PIN</string>
+    <string name="confirm_pin_subtitle">Saisissez à nouveau votre code PIN pour confirmer</string>
+    <string name="pin_mismatch">Les codes PIN ne correspondent pas. Veuillez réessayer.</string>
+    <string name="pin_created_success">Code PIN créé avec succès !</string>
+    <string name="enter_pin">Saisir le code PIN</string>
+    <string name="enter_pin_to_unlock">Saisir le code PIN pour déverrouiller</string>
+
+    <!-- Calculator -->
+    <string name="calculator_hint">Mode calculatrice - Entrez le code secret pour accéder au coffre-fort</string>
+
+    <!-- Vault Home -->
+    <string name="vault_title">Mon coffre-fort</string>
+    <string name="no_files">Aucun fichier dans le coffre-fort</string>
+    <string name="no_files_desc">Appuyez sur + pour ajouter des photos ou des vidéos</string>
+    <string name="add_files">Ajouter des fichiers</string>
+    <string name="select_images">Sélectionner des images</string>
+    <string name="select_videos">Sélectionner des vidéos</string>
+    <string name="items_selected">%1$d sélectionné(s)</string>
+
+    <!-- Settings -->
+    <string name="settings">Paramètres</string>
+    <string name="change_pin">Changer le code PIN</string>
+    <string name="biometric_auth">Déverrouillage par empreinte digitale</string>
+    <string name="auto_lock">Verrouillage automatique</string>
+    <string name="theme">Thème</string>
+    <string name="intruder_selfie">Selfie d\'intrus</string>
+    <string name="about">À propos</string>
+    <string name="clear_cache">Effacer le cache</string>
+    <string name="backup_restore">Sauvegarde et restauration</string>
+
+    <!-- Menu Items -->
+    <string name="menu_settings">Paramètres</string>
+    <string name="menu_select">Sélectionner</string>
+    <string name="menu_sort">Trier</string>
+    <string name="menu_search">Rechercher</string>
+
+    <!-- Actions -->
+    <string name="delete">Supprimer</string>
+    <string name="share">Partager</string>
+    <string name="restore">Restaurer dans la galerie</string>
+    <string name="cancel">Annuler</string>
+    <string name="ok">OK</string>
+    <string name="confirm">Confirmer</string>
+
+    <!-- Dialogs -->
+    <string name="delete_confirm_title">Supprimer les fichiers ?</string>
+    <string name="delete_confirm_message">Êtes-vous sûr de vouloir supprimer %1$d fichier(s) ?</string>
+    <string name="restore_confirm_title">Restaurer les fichiers ?</string>
+    <string name="restore_confirm_message">Les fichiers seront restaurés dans votre galerie</string>
+
+    <!-- Permissions -->
+    <string name="permission_storage_required">L\'autorisation de stockage est requise pour accéder aux fichiers</string>
+    <string name="permission_camera_required">L\'autorisation de l\'appareil photo est requise pour le selfie d\'intrus</string>
+
+    <!-- Messages -->
+    <string name="locking_files">Chiffrement des fichiers…</string>
+    <string name="unlocking_files">Déchiffrement des fichiers…</string>
+    <string name="files_locked_success">%1$d fichier(s) verrouillé(s) avec succès</string>
+    <string name="files_deleted_success">%1$d fichier(s) supprimé(s) avec succès</string>
+    <string name="error_occurred">Une erreur s\'est produite. Veuillez réessayer.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back_button">Retour</string>
+    <string name="cd_menu_button">Menu</string>
+    <string name="cd_add_button">Ajouter des fichiers</string>
+    <string name="cd_image_thumbnail">Miniature d\'image</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">Sélectionner la langue</string>
+    <string name="choose_language">Choisissez votre langue</string>
+    <string name="language_subtitle">Sélectionnez votre langue préférée pour l\'application</string>
+    <string name="search_language">Rechercher une langue…</string>
+    <string name="apply_language">Appliquer</string>
+    <string name="language_flag">Drapeau de la langue</string>
+    <string name="language_changed">Langue modifiée avec succès</string>
+    <string name="select_language_prompt">Veuillez sélectionner une langue</string>
+    <string name="select_theme">Select Theme</string>
+</resources>

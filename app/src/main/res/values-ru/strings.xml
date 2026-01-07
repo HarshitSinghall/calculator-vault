@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name" translatable="false">Calculator Vault</string>
+    <string name="app_tagline">Ваша конфиденциальность, защищена</string>
+    <string name="version_info">Version 1.0.0</string>
+    <string name="app_logo">Логотип приложения</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Добро пожаловать в Calculator Vault</string>
+    <string name="onboarding_desc_1">Скройте свои личные фотографии, видео и файлы за рабочим интерфейсом калькулятора</string>
+
+    <string name="onboarding_title_2">Военная безопасность</string>
+    <string name="onboarding_desc_2">Ваши файлы зашифрованы с использованием шифрования AES-256, обеспечивая максимальную безопасность</string>
+
+    <string name="onboarding_title_3">Маскировка под калькулятор</string>
+    <string name="onboarding_desc_3">Никто не заподозрит, что это хранилище. Оно также работает как настоящий калькулятор!</string>
+
+    <string name="onboarding_title_4">Полная конфиденциальность</string>
+    <string name="onboarding_desc_4">Делайте фотографии, блокируйте файлы и сохраняйте все в тайне с помощью PIN-кода или защиты отпечатком пальца</string>
+
+    <string name="btn_next">Далее</string>
+    <string name="btn_skip">Пропустить</string>
+    <string name="btn_get_started">Начать</string>
+
+    <!-- PIN Setup -->
+    <string name="setup_pin_title">Создайте свой PIN-код</string>
+    <string name="setup_pin_subtitle">Выберите 4-значный PIN-код для защиты вашего хранилища</string>
+    <string name="confirm_pin_title">Подтвердите свой PIN-код</string>
+    <string name="confirm_pin_subtitle">Введите свой PIN-код еще раз для подтверждения</string>
+    <string name="pin_mismatch">PIN-коды не совпадают. Пожалуйста, попробуйте еще раз.</string>
+    <string name="pin_created_success">PIN-код успешно создан!</string>
+    <string name="enter_pin">Введите PIN-код</string>
+    <string name="enter_pin_to_unlock">Введите PIN-код для разблокировки</string>
+
+    <!-- Calculator -->
+    <string name="calculator_hint">Режим калькулятора - Введите секретный код для доступа к хранилищу</string>
+
+    <!-- Vault Home -->
+    <string name="vault_title">Мое хранилище</string>
+    <string name="no_files">Нет файлов в хранилище</string>
+    <string name="no_files_desc">Нажмите +, чтобы добавить фотографии или видео</string>
+    <string name="add_files">Добавить файлы</string>
+    <string name="select_images">Выбрать изображения</string>
+    <string name="select_videos">Выбрать видео</string>
+    <string name="items_selected">Выбрано: %1$d</string>
+
+    <!-- Settings -->
+    <string name="settings">Настройки</string>
+    <string name="change_pin">Изменить PIN-код</string>
+    <string name="biometric_auth">Разблокировка отпечатком пальца</string>
+    <string name="auto_lock">Автоматическая блокировка</string>
+    <string name="theme">Тема</string>
+    <string name="intruder_selfie">Селфи злоумышленника</string>
+    <string name="about">О программе</string>
+    <string name="clear_cache">Очистить кэш</string>
+    <string name="backup_restore">Резервное копирование и восстановление</string>
+
+    <!-- Menu Items -->
+    <string name="menu_settings">Настройки</string>
+    <string name="menu_select">Выбрать</string>
+    <string name="menu_sort">Сортировать</string>
+    <string name="menu_search">Поиск</string>
+
+    <!-- Actions -->
+    <string name="delete">Удалить</string>
+    <string name="share">Поделиться</string>
+    <string name="restore">Восстановить в галерею</string>
+    <string name="cancel">Отмена</string>
+    <string name="ok">ОК</string>
+    <string name="confirm">Подтвердить</string>
+
+    <!-- Dialogs -->
+    <string name="delete_confirm_title">Удалить файлы?</string>
+    <string name="delete_confirm_message">Вы уверены, что хотите удалить %1$d файл(ов)?</string>
+    <string name="restore_confirm_title">Восстановить файлы?</string>
+    <string name="restore_confirm_message">Файлы будут восстановлены в вашу галерею</string>
+
+    <!-- Permissions -->
+    <string name="permission_storage_required">Для доступа к файлам требуется разрешение на хранение</string>
+    <string name="permission_camera_required">Для селфи злоумышленника требуется разрешение камеры</string>
+
+    <!-- Messages -->
+    <string name="locking_files">Шифрование файлов…</string>
+    <string name="unlocking_files">Расшифровка файлов…</string>
+    <string name="files_locked_success">%1$d файл(ов) успешно заблокировано</string>
+    <string name="files_deleted_success">%1$d файл(ов) успешно удалено</string>
+    <string name="error_occurred">Произошла ошибка. Пожалуйста, попробуйте еще раз.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back_button">Назад</string>
+    <string name="cd_menu_button">Меню</string>
+    <string name="cd_add_button">Добавить файлы</string>
+    <string name="cd_image_thumbnail">Миниатюра изображения</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">Выбрать язык</string>
+    <string name="choose_language">Выберите свой язык</string>
+    <string name="language_subtitle">Выберите предпочитаемый язык для приложения</string>
+    <string name="search_language">Искать язык…</string>
+    <string name="apply_language">Применить</string>
+    <string name="language_flag">Флаг языка</string>
+    <string name="language_changed">Язык успешно изменен</string>
+    <string name="select_language_prompt">Пожалуйста, выберите язык</string>
+    <string name="select_theme">Select Theme</string>
+</resources>

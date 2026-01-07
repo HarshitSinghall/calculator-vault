@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name" translatable="false">Calculator Vault</string>
+    <string name="app_tagline">Privasi Anda, Terlindungi</string>
+    <string name="version_info">Versi 1.0.0</string>
+    <string name="app_logo">Logo Aplikasi</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Selamat Datang di Calculator Vault</string>
+    <string name="onboarding_desc_1">Sembunyikan foto, video, dan file pribadi Anda di balik antarmuka kalkulator yang berfungsi</string>
+
+    <string name="onboarding_title_2">Keamanan Tingkat Militer</string>
+    <string name="onboarding_desc_2">File Anda dienkripsi dengan enkripsi AES-256, memastikan keamanan maksimum</string>
+
+    <string name="onboarding_title_3">Menyamar sebagai Kalkulator</string>
+    <string name="onboarding_desc_3">Tidak ada yang akan curiga itu adalah brankas. Ini juga berfungsi sebagai kalkulator sungguhan!</string>
+
+    <string name="onboarding_title_4">Privasi Lengkap</string>
+    <string name="onboarding_desc_4">Ambil foto, kunci file, dan jaga semuanya tetap pribadi dengan PIN atau perlindungan sidik jari</string>
+
+    <string name="btn_next">Berikutnya</string>
+    <string name="btn_skip">Lewati</string>
+    <string name="btn_get_started">Mulai</string>
+
+    <!-- PIN Setup -->
+    <string name="setup_pin_title">Buat PIN Anda</string>
+    <string name="setup_pin_subtitle">Pilih PIN 4 digit untuk mengamankan brankas Anda</string>
+    <string name="confirm_pin_title">Konfirmasi PIN Anda</string>
+    <string name="confirm_pin_subtitle">Masukkan PIN Anda lagi untuk mengonfirmasi</string>
+    <string name="pin_mismatch">PIN tidak cocok. Silakan coba lagi.</string>
+    <string name="pin_created_success">PIN berhasil dibuat!</string>
+    <string name="enter_pin">Masukkan PIN</string>
+    <string name="enter_pin_to_unlock">Masukkan PIN untuk membuka kunci</string>
+
+    <!-- Calculator -->
+    <string name="calculator_hint">Mode kalkulator - Masukkan kode rahasia untuk mengakses brankas</string>
+
+    <!-- Vault Home -->
+    <string name="vault_title">Brankas Saya</string>
+    <string name="no_files">Tidak ada file di brankas</string>
+    <string name="no_files_desc">Ketuk + untuk menambahkan foto atau video</string>
+    <string name="add_files">Tambah File</string>
+    <string name="select_images">Pilih Gambar</string>
+    <string name="select_videos">Pilih Video</string>
+    <string name="items_selected">%1$d dipilih</string>
+
+    <!-- Settings -->
+    <string name="settings">Pengaturan</string>
+    <string name="change_pin">Ubah PIN</string>
+    <string name="biometric_auth">Buka Kunci Sidik Jari</string>
+    <string name="auto_lock">Kunci Otomatis</string>
+    <string name="theme">Tema</string>
+    <string name="intruder_selfie">Selfie Penyusup</string>
+    <string name="about">Tentang</string>
+    <string name="clear_cache">Bersihkan Cache</string>
+    <string name="backup_restore">Cadangkan dan Pulihkan</string>
+
+    <!-- Menu Items -->
+    <string name="menu_settings">Pengaturan</string>
+    <string name="menu_select">Pilih</string>
+    <string name="menu_sort">Urutkan</string>
+    <string name="menu_search">Cari</string>
+
+    <!-- Actions -->
+    <string name="delete">Hapus</string>
+    <string name="share">Bagikan</string>
+    <string name="restore">Pulihkan ke Galeri</string>
+    <string name="cancel">Batal</string>
+    <string name="ok">OK</string>
+    <string name="confirm">Konfirmasi</string>
+
+    <!-- Dialogs -->
+    <string name="delete_confirm_title">Hapus File?</string>
+    <string name="delete_confirm_message">Apakah Anda yakin ingin menghapus %1$d file?</string>
+    <string name="restore_confirm_title">Pulihkan File?</string>
+    <string name="restore_confirm_message">File akan dipulihkan ke galeri Anda</string>
+
+    <!-- Permissions -->
+    <string name="permission_storage_required">Izin penyimpanan diperlukan untuk mengakses file</string>
+    <string name="permission_camera_required">Izin kamera diperlukan untuk selfie penyusup</string>
+
+    <!-- Messages -->
+    <string name="locking_files">Mengenkripsi file…</string>
+    <string name="unlocking_files">Mendekripsi file…</string>
+    <string name="files_locked_success">%1$d file berhasil dikunci</string>
+    <string name="files_deleted_success">%1$d file berhasil dihapus</string>
+    <string name="error_occurred">Terjadi kesalahan. Silakan coba lagi.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back_button">Kembali</string>
+    <string name="cd_menu_button">Menu</string>
+    <string name="cd_add_button">Tambah file</string>
+    <string name="cd_image_thumbnail">Gambar mini</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">Pilih Bahasa</string>
+    <string name="choose_language">Pilih Bahasa Anda</string>
+    <string name="language_subtitle">Pilih bahasa pilihan Anda untuk aplikasi</string>
+    <string name="search_language">Cari bahasa…</string>
+    <string name="apply_language">Terapkan</string>
+    <string name="language_flag">Bendera bahasa</string>
+    <string name="language_changed">Bahasa berhasil diubah</string>
+    <string name="select_language_prompt">Silakan pilih bahasa</string>
+    <string name="select_theme">Select Theme</string>
+</resources>

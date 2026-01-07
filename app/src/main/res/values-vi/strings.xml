@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name" translatable="false">Calculator Vault</string>
+    <string name="app_tagline">Quyền riêng tư của bạn, được bảo mật</string>
+    <string name="version_info">Phiên bản 1.0.0</string>
+    <string name="app_logo">Logo ứng dụng</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Chào mừng đến với Calculator Vault</string>
+    <string name="onboarding_desc_1">Ẩn ảnh, video và tệp riêng tư của bạn phía sau giao diện máy tính hoạt động</string>
+
+    <string name="onboarding_title_2">Bảo mật cấp quân sự</string>
+    <string name="onboarding_desc_2">Các tệp của bạn được mã hóa bằng mã hóa AES-256, đảm bảo bảo mật tối đa</string>
+
+    <string name="onboarding_title_3">Ngụy trang thành máy tính</string>
+    <string name="onboarding_desc_3">Không ai sẽ nghi ngờ đó là một kho tiền. Nó cũng hoạt động như một máy tính thực sự!</string>
+
+    <string name="onboarding_title_4">Quyền riêng tư hoàn chỉnh</string>
+    <string name="onboarding_desc_4">Chụp ảnh, khóa tệp và giữ mọi thứ riêng tư bằng mã PIN hoặc bảo vệ bằng vân tay</string>
+
+    <string name="btn_next">Tiếp theo</string>
+    <string name="btn_skip">Bỏ qua</string>
+    <string name="btn_get_started">Bắt đầu</string>
+
+    <!-- PIN Setup -->
+    <string name="setup_pin_title">Tạo mã PIN của bạn</string>
+    <string name="setup_pin_subtitle">Chọn mã PIN 4 chữ số để bảo mật kho tiền của bạn</string>
+    <string name="confirm_pin_title">Xác nhận mã PIN của bạn</string>
+    <string name="confirm_pin_subtitle">Nhập lại mã PIN của bạn để xác nhận</string>
+    <string name="pin_mismatch">Mã PIN không khớp. Vui lòng thử lại.</string>
+    <string name="pin_created_success">Mã PIN đã được tạo thành công!</string>
+    <string name="enter_pin">Nhập mã PIN</string>
+    <string name="enter_pin_to_unlock">Nhập mã PIN để mở khóa</string>
+
+    <!-- Calculator -->
+    <string name="calculator_hint">Chế độ máy tính - Nhập mã bí mật để truy cập kho tiền</string>
+
+    <!-- Vault Home -->
+    <string name="vault_title">Kho tiền của tôi</string>
+    <string name="no_files">Không có tệp nào trong kho tiền</string>
+    <string name="no_files_desc">Chạm + để thêm ảnh hoặc video</string>
+    <string name="add_files">Thêm tệp</string>
+    <string name="select_images">Chọn ảnh</string>
+    <string name="select_videos">Chọn video</string>
+    <string name="items_selected">%1$d đã chọn</string>
+
+    <!-- Settings -->
+    <string name="settings">Cài đặt</string>
+    <string name="change_pin">Thay đổi mã PIN</string>
+    <string name="biometric_auth">Mở khóa bằng vân tay</string>
+    <string name="auto_lock">Tự động khóa</string>
+    <string name="theme">Chủ đề</string>
+    <string name="intruder_selfie">Ảnh tự sướng của kẻ xâm nhập</string>
+    <string name="about">Giới thiệu</string>
+    <string name="clear_cache">Xóa bộ nhớ đệm</string>
+    <string name="backup_restore">Sao lưu và khôi phục</string>
+
+    <!-- Menu Items -->
+    <string name="menu_settings">Cài đặt</string>
+    <string name="menu_select">Chọn</string>
+    <string name="menu_sort">Sắp xếp</string>
+    <string name="menu_search">Tìm kiếm</string>
+
+    <!-- Actions -->
+    <string name="delete">Xóa</string>
+    <string name="share">Chia sẻ</string>
+    <string name="restore">Khôi phục vào thư viện</string>
+    <string name="cancel">Hủy</string>
+    <string name="ok">OK</string>
+    <string name="confirm">Xác nhận</string>
+
+    <!-- Dialogs -->
+    <string name="delete_confirm_title">Xóa tệp?</string>
+    <string name="delete_confirm_message">Bạn có chắc chắn muốn xóa %1$d tệp không?</string>
+    <string name="restore_confirm_title">Khôi phục tệp?</string>
+    <string name="restore_confirm_message">Các tệp sẽ được khôi phục vào thư viện của bạn</string>
+
+    <!-- Permissions -->
+    <string name="permission_storage_required">Cần có quyền lưu trữ để truy cập tệp</string>
+    <string name="permission_camera_required">Cần có quyền camera để chụp ảnh tự sướng kẻ xâm nhập</string>
+
+    <!-- Messages -->
+    <string name="locking_files">Đang mã hóa tệp…</string>
+    <string name="unlocking_files">Đang giải mã tệp…</string>
+    <string name="files_locked_success">%1$d tệp đã được khóa thành công</string>
+    <string name="files_deleted_success">%1$d tệp đã được xóa thành công</string>
+    <string name="error_occurred">Đã xảy ra lỗi. Vui lòng thử lại.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back_button">Quay lại</string>
+    <string name="cd_menu_button">Menu</string>
+    <string name="cd_add_button">Thêm tệp</string>
+    <string name="cd_image_thumbnail">Hình thu nhỏ</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">Chọn ngôn ngữ</string>
+    <string name="choose_language">Chọn ngôn ngữ của bạn</string>
+    <string name="language_subtitle">Chọn ngôn ngữ ưa thích của bạn cho ứng dụng</string>
+    <string name="search_language">Tìm kiếm ngôn ngữ…</string>
+    <string name="apply_language">Áp dụng</string>
+    <string name="language_flag">Cờ ngôn ngữ</string>
+    <string name="language_changed">Ngôn ngữ đã được thay đổi thành công</string>
+    <string name="select_language_prompt">Vui lòng chọn một ngôn ngữ</string>
+    <string name="select_theme">Select Theme</string>
+</resources>

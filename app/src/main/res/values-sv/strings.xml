@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name" translatable="false">Calculator Vault</string>
+    <string name="app_tagline">Din integritet, säkrad</string>
+    <string name="version_info">Version 1.0.0</string>
+    <string name="app_logo">Applogotyp</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Välkommen till Calculator Vault</string>
+    <string name="onboarding_desc_1">Dölj dina privata foton, videor och filer bakom ett fungerande kalkylatorgränssnitt</string>
+
+    <string name="onboarding_title_2">Militärklassad säkerhet</string>
+    <string name="onboarding_desc_2">Dina filer är krypterade med AES-256-kryptering, vilket garanterar maximal säkerhet</string>
+
+    <string name="onboarding_title_3">Maskerad som kalkylator</string>
+    <string name="onboarding_desc_3">Ingen kommer att misstänka att det är ett valv. Det fungerar också som en riktig kalkylator!</string>
+
+    <string name="onboarding_title_4">Fullständig integritet</string>
+    <string name="onboarding_desc_4">Ta foton, lås filer och håll allt privat med PIN- eller fingeravtrycksskydd</string>
+
+    <string name="btn_next">Nästa</string>
+    <string name="btn_skip">Hoppa över</string>
+    <string name="btn_get_started">Kom igång</string>
+
+    <!-- PIN Setup -->
+    <string name="setup_pin_title">Skapa din PIN-kod</string>
+    <string name="setup_pin_subtitle">Välj en 4-siffrig PIN-kod för att säkra ditt valv</string>
+    <string name="confirm_pin_title">Bekräfta din PIN-kod</string>
+    <string name="confirm_pin_subtitle">Ange din PIN-kod igen för att bekräfta</string>
+    <string name="pin_mismatch">PIN-koderna matchar inte. Försök igen.</string>
+    <string name="pin_created_success">PIN-koden skapades framgångsrikt!</string>
+    <string name="enter_pin">Ange PIN-kod</string>
+    <string name="enter_pin_to_unlock">Ange PIN-kod för att låsa upp</string>
+
+    <!-- Calculator -->
+    <string name="calculator_hint">Kalkylatorläge - Ange hemlig kod för att komma åt valvet</string>
+
+    <!-- Vault Home -->
+    <string name="vault_title">Mitt valv</string>
+    <string name="no_files">Inga filer i valvet</string>
+    <string name="no_files_desc">Tryck på + för att lägga till foton eller videor</string>
+    <string name="add_files">Lägg till filer</string>
+    <string name="select_images">Välj bilder</string>
+    <string name="select_videos">Välj videor</string>
+    <string name="items_selected">%1$d valda</string>
+
+    <!-- Settings -->
+    <string name="settings">Inställningar</string>
+    <string name="change_pin">Ändra PIN-kod</string>
+    <string name="biometric_auth">Fingeravtrycksupplåsning</string>
+    <string name="auto_lock">Automatisk låsning</string>
+    <string name="theme">Tema</string>
+    <string name="intruder_selfie">Inkräktar-selfie</string>
+    <string name="about">Om</string>
+    <string name="clear_cache">Rensa cache</string>
+    <string name="backup_restore">Säkerhetskopiering och återställning</string>
+
+    <!-- Menu Items -->
+    <string name="menu_settings">Inställningar</string>
+    <string name="menu_select">Välj</string>
+    <string name="menu_sort">Sortera</string>
+    <string name="menu_search">Sök</string>
+
+    <!-- Actions -->
+    <string name="delete">Radera</string>
+    <string name="share">Dela</string>
+    <string name="restore">Återställ till galleri</string>
+    <string name="cancel">Avbryt</string>
+    <string name="ok">OK</string>
+    <string name="confirm">Bekräfta</string>
+
+    <!-- Dialogs -->
+    <string name="delete_confirm_title">Radera filer?</string>
+    <string name="delete_confirm_message">Är du säker på att du vill radera %1$d fil(er)?</string>
+    <string name="restore_confirm_title">Återställ filer?</string>
+    <string name="restore_confirm_message">Filer kommer att återställas till ditt galleri</string>
+
+    <!-- Permissions -->
+    <string name="permission_storage_required">Lagringsbehörighet krävs för att komma åt filer</string>
+    <string name="permission_camera_required">Kamerabehörighet krävs för inkräktar-selfie</string>
+
+    <!-- Messages -->
+    <string name="locking_files">Krypterar filer…</string>
+    <string name="unlocking_files">Avkrypterar filer…</string>
+    <string name="files_locked_success">%1$d fil(er) låsta framgångsrikt</string>
+    <string name="files_deleted_success">%1$d fil(er) raderade framgångsrikt</string>
+    <string name="error_occurred">Ett fel uppstod. Försök igen.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back_button">Tillbaka</string>
+    <string name="cd_menu_button">Meny</string>
+    <string name="cd_add_button">Lägg till filer</string>
+    <string name="cd_image_thumbnail">Bildminiatyr</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">Välj språk</string>
+    <string name="choose_language">Välj ditt språk</string>
+    <string name="language_subtitle">Välj ditt föredragna språk för appen</string>
+    <string name="search_language">Sök språk…</string>
+    <string name="apply_language">Verkställ</string>
+    <string name="language_flag">Språkflagga</string>
+    <string name="language_changed">Språk ändrat framgångsrikt</string>
+    <string name="select_language_prompt">Vänligen välj ett språk</string>
+    <string name="select_theme">Select Theme</string>
+</resources>

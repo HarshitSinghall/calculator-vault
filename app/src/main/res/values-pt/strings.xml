@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name" translatable="false">Calculator Vault</string>
+    <string name="app_tagline">Sua Privacidade, Protegida</string>
+    <string name="version_info">Version 1.0.0</string>
+    <string name="app_logo">Logotipo do aplicativo</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Bem-vindo ao Calculator Vault</string>
+    <string name="onboarding_desc_1">Esconda suas fotos, vídeos e arquivos privados atrás de uma interface de calculadora funcional</string>
+
+    <string name="onboarding_title_2">Segurança de Nível Militar</string>
+    <string name="onboarding_desc_2">Seus arquivos são criptografados com criptografia AES-256, garantindo segurança máxima</string>
+
+    <string name="onboarding_title_3">Disfarçado de Calculadora</string>
+    <string name="onboarding_desc_3">Ninguém suspeitará que é um cofre. Ele também funciona como uma calculadora real!</string>
+
+    <string name="onboarding_title_4">Privacidade Completa</string>
+    <string name="onboarding_desc_4">Tire fotos, bloqueie arquivos e mantenha tudo privado com proteção por PIN ou impressão digital</string>
+
+    <string name="btn_next">Próximo</string>
+    <string name="btn_skip">Pular</string>
+    <string name="btn_get_started">Começar</string>
+
+    <!-- PIN Setup -->
+    <string name="setup_pin_title">Crie seu PIN</string>
+    <string name="setup_pin_subtitle">Escolha um PIN de 4 dígitos para proteger seu cofre</string>
+    <string name="confirm_pin_title">Confirme seu PIN</string>
+    <string name="confirm_pin_subtitle">Digite seu PIN novamente para confirmar</string>
+    <string name="pin_mismatch">Os PINs não correspondem. Por favor, tente novamente.</string>
+    <string name="pin_created_success">PIN criado com sucesso!</string>
+    <string name="enter_pin">Inserir PIN</string>
+    <string name="enter_pin_to_unlock">Inserir PIN para desbloquear</string>
+
+    <!-- Calculator -->
+    <string name="calculator_hint">Modo calculadora - Digite o código secreto para acessar o cofre</string>
+
+    <!-- Vault Home -->
+    <string name="vault_title">Meu Cofre</string>
+    <string name="no_files">Nenhum arquivo no cofre</string>
+    <string name="no_files_desc">Toque em + para adicionar fotos ou vídeos</string>
+    <string name="add_files">Adicionar Arquivos</string>
+    <string name="select_images">Selecionar Imagens</string>
+    <string name="select_videos">Selecionar Vídeos</string>
+    <string name="items_selected">%1$d selecionado(s)</string>
+
+    <!-- Settings -->
+    <string name="settings">Configurações</string>
+    <string name="change_pin">Alterar PIN</string>
+    <string name="biometric_auth">Desbloqueio por Impressão Digital</string>
+    <string name="auto_lock">Bloqueio Automático</string>
+    <string name="theme">Tema</string>
+    <string name="intruder_selfie">Selfie de Intruso</string>
+    <string name="about">Sobre</string>
+    <string name="clear_cache">Limpar Cache</string>
+    <string name="backup_restore">Backup e Restauração</string>
+
+    <!-- Menu Items -->
+    <string name="menu_settings">Configurações</string>
+    <string name="menu_select">Selecionar</string>
+    <string name="menu_sort">Ordenar</string>
+    <string name="menu_search">Pesquisar</string>
+
+    <!-- Actions -->
+    <string name="delete">Excluir</string>
+    <string name="share">Compartilhar</string>
+    <string name="restore">Restaurar para a Galeria</string>
+    <string name="cancel">Cancelar</string>
+    <string name="ok">OK</string>
+    <string name="confirm">Confirmar</string>
+
+    <!-- Dialogs -->
+    <string name="delete_confirm_title">Excluir Arquivos?</string>
+    <string name="delete_confirm_message">Tem certeza de que deseja excluir %1$d arquivo(s)?</string>
+    <string name="restore_confirm_title">Restaurar Arquivos?</string>
+    <string name="restore_confirm_message">Os arquivos serão restaurados para sua galeria</string>
+
+    <!-- Permissions -->
+    <string name="permission_storage_required">Permissão de armazenamento é necessária para acessar arquivos</string>
+    <string name="permission_camera_required">Permissão da câmera é necessária para selfie de intruso</string>
+
+    <!-- Messages -->
+    <string name="locking_files">Criptografando arquivos…</string>
+    <string name="unlocking_files">Descriptografando arquivos…</string>
+    <string name="files_locked_success">%1$d arquivo(s) bloqueado(s) com sucesso</string>
+    <string name="files_deleted_success">%1$d arquivo(s) excluído(s) com sucesso</string>
+    <string name="error_occurred">Ocorreu um erro. Por favor, tente novamente.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back_button">Voltar</string>
+    <string name="cd_menu_button">Menu</string>
+    <string name="cd_add_button">Adicionar arquivos</string>
+    <string name="cd_image_thumbnail">Miniatura da imagem</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">Selecionar Idioma</string>
+    <string name="choose_language">Escolha seu Idioma</string>
+    <string name="language_subtitle">Selecione seu idioma preferido para o aplicativo</string>
+    <string name="search_language">Pesquisar idioma…</string>
+    <string name="apply_language">Aplicar</string>
+    <string name="language_flag">Bandeira do idioma</string>
+    <string name="language_changed">Idioma alterado com sucesso</string>
+    <string name="select_language_prompt">Por favor, selecione um idioma</string>
+    <string name="select_theme">Select Theme</string>
+</resources>

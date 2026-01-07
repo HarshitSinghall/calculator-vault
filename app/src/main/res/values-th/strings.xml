@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name" translatable="false">Calculator Vault</string>
+    <string name="app_tagline">ความเป็นส่วนตัวของคุณ ปลอดภัย</string>
+    <string name="version_info">เวอร์ชัน 1.0.0</string>
+    <string name="app_logo">โลโก้แอป</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">ยินดีต้อนรับสู่ Calculator Vault</string>
+    <string name="onboarding_desc_1">ซ่อนรูปภาพ วิดีโอ และไฟล์ส่วนตัวของคุณไว้หลังอินเทอร์เฟซเครื่องคิดเลขที่ใช้งานได้</string>
+
+    <string name="onboarding_title_2">ความปลอดภัยระดับทหาร</string>
+    <string name="onboarding_desc_2">ไฟล์ของคุณถูกเข้ารหัสด้วย AES-256 เพื่อความปลอดภัยสูงสุด</string>
+
+    <string name="onboarding_title_3">ปลอมตัวเป็นเครื่องคิดเลข</string>
+    <string name="onboarding_desc_3">ไม่มีใครสงสัยว่ามันเป็นห้องนิรภัย มันทำงานเหมือนเครื่องคิดเลขจริงด้วย!</string>
+
+    <string name="onboarding_title_4">ความเป็นส่วนตัวสมบูรณ์</string>
+    <string name="onboarding_desc_4">ถ่ายภาพ ล็อกไฟล์ และเก็บทุกอย่างเป็นส่วนตัวด้วย PIN หรือการป้องกันด้วยลายนิ้วมือ</string>
+
+    <string name="btn_next">ถัดไป</string>
+    <string name="btn_skip">ข้าม</string>
+    <string name="btn_get_started">เริ่มต้น</string>
+
+    <!-- PIN Setup -->
+    <string name="setup_pin_title">สร้าง PIN ของคุณ</string>
+    <string name="setup_pin_subtitle">เลือก PIN 4 หลักเพื่อรักษาความปลอดภัยห้องนิรภัยของคุณ</string>
+    <string name="confirm_pin_title">ยืนยัน PIN ของคุณ</string>
+    <string name="confirm_pin_subtitle">ป้อน PIN ของคุณอีกครั้งเพื่อยืนยัน</string>
+    <string name="pin_mismatch">PIN ไม่ตรงกัน โปรดลองอีกครั้ง</string>
+    <string name="pin_created_success">สร้าง PIN สำเร็จแล้ว!</string>
+    <string name="enter_pin">ป้อน PIN</string>
+    <string name="enter_pin_to_unlock">ป้อน PIN เพื่อปลดล็อก</string>
+
+    <!-- Calculator -->
+    <string name="calculator_hint">โหมดเครื่องคิดเลข - ป้อนรหัสลับเพื่อเข้าถึงห้องนิรภัย</string>
+
+    <!-- Vault Home -->
+    <string name="vault_title">ห้องนิรภัยของฉัน</string>
+    <string name="no_files">ไม่มีไฟล์ในห้องนิรภัย</string>
+    <string name="no_files_desc">แตะ + เพื่อเพิ่มรูปภาพหรือวิดีโอ</string>
+    <string name="add_files">เพิ่มไฟล์</string>
+    <string name="select_images">เลือกรูปภาพ</string>
+    <string name="select_videos">เลือกวิดีโอ</string>
+    <string name="items_selected">%1$d รายการที่เลือก</string>
+
+    <!-- Settings -->
+    <string name="settings">การตั้งค่า</string>
+    <string name="change_pin">เปลี่ยน PIN</string>
+    <string name="biometric_auth">ปลดล็อกด้วยลายนิ้วมือ</string>
+    <string name="auto_lock">ล็อกอัตโนมัติ</string>
+    <string name="theme">ธีม</string>
+    <string name="intruder_selfie">เซลฟี่ผู้บุกรุก</string>
+    <string name="about">เกี่ยวกับ</string>
+    <string name="clear_cache">ล้างแคช</string>
+    <string name="backup_restore">สำรองและกู้คืน</string>
+
+    <!-- Menu Items -->
+    <string name="menu_settings">การตั้งค่า</string>
+    <string name="menu_select">เลือก</string>
+    <string name="menu_sort">เรียงลำดับ</string>
+    <string name="menu_search">ค้นหา</string>
+
+    <!-- Actions -->
+    <string name="delete">ลบ</string>
+    <string name="share">แชร์</string>
+    <string name="restore">กู้คืนไปยังแกลเลอรี</string>
+    <string name="cancel">ยกเลิก</string>
+    <string name="ok">ตกลง</string>
+    <string name="confirm">ยืนยัน</string>
+
+    <!-- Dialogs -->
+    <string name="delete_confirm_title">ลบไฟล์?</string>
+    <string name="delete_confirm_message">คุณแน่ใจหรือไม่ว่าต้องการลบ %1$d ไฟล์?</string>
+    <string name="restore_confirm_title">กู้คืนไฟล์?</string>
+    <string name="restore_confirm_message">ไฟล์จะถูกกู้คืนไปยังแกลเลอรีของคุณ</string>
+
+    <!-- Permissions -->
+    <string name="permission_storage_required">ต้องได้รับอนุญาตการจัดเก็บเพื่อเข้าถึงไฟล์</string>
+    <string name="permission_camera_required">ต้องได้รับอนุญาตกล้องสำหรับเซลฟี่ผู้บุกรุก</string>
+
+    <!-- Messages -->
+    <string name="locking_files">กำลังเข้ารหัสไฟล์…</string>
+    <string name="unlocking_files">กำลังถอดรหัสไฟล์…</string>
+    <string name="files_locked_success">ล็อก %1$d ไฟล์สำเร็จแล้ว</string>
+    <string name="files_deleted_success">ลบ %1$d ไฟล์สำเร็จแล้ว</string>
+    <string name="error_occurred">เกิดข้อผิดพลาด โปรดลองอีกครั้ง</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back_button">กลับ</string>
+    <string name="cd_menu_button">เมนู</string>
+    <string name="cd_add_button">เพิ่มไฟล์</string>
+    <string name="cd_image_thumbnail">ภาพขนาดย่อ</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">เลือกภาษา</string>
+    <string name="choose_language">เลือกภาษาของคุณ</string>
+    <string name="language_subtitle">เลือกภาษาที่คุณต้องการสำหรับแอป</string>
+    <string name="search_language">ค้นหาภาษา…</string>
+    <string name="apply_language">ใช้</string>
+    <string name="language_flag">ธงภาษา</string>
+    <string name="language_changed">เปลี่ยนภาษาสำเร็จแล้ว</string>
+    <string name="select_language_prompt">โปรดเลือกภาษา</string>
+    <string name="select_theme">Select Theme</string>
+</resources>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name" translatable="false">Calculator Vault</string>
+    <string name="app_tagline">Uw privacy, beveiligd</string>
+    <string name="version_info">Versie 1.0.0</string>
+    <string name="app_logo">App-logo</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Welkom bij Calculator Vault</string>
+    <string name="onboarding_desc_1">Verberg uw privé-foto\'s, video\'s en bestanden achter een werkende rekenmachine-interface</string>
+
+    <string name="onboarding_title_2">Militaire Beveiliging</string>
+    <string name="onboarding_desc_2">Uw bestanden zijn versleuteld met AES-256-encryptie, wat maximale beveiliging garandeert</string>
+
+    <string name="onboarding_title_3">Vermomd als Rekenmachine</string>
+    <string name="onboarding_desc_3">Niemand zal vermoeden dat het een kluis is. Het werkt ook als een echte rekenmachine!</string>
+
+    <string name="onboarding_title_4">Volledige Privacy</string>
+    <string name="onboarding_desc_4">Maak foto\'s, vergrendel bestanden en houd alles privé met PIN- of vingerafdrukbeveiliging</string>
+
+    <string name="btn_next">Volgende</string>
+    <string name="btn_skip">Overslaan</string>
+    <string name="btn_get_started">Beginnen</string>
+
+    <!-- PIN Setup -->
+    <string name="setup_pin_title">Maak uw PIN aan</string>
+    <string name="setup_pin_subtitle">Kies een 4-cijferige PIN om uw kluis te beveiligen</string>
+    <string name="confirm_pin_title">Bevestig uw PIN</string>
+    <string name="confirm_pin_subtitle">Voer uw PIN opnieuw in om te bevestigen</string>
+    <string name="pin_mismatch">PIN\'s komen niet overeen. Probeer het opnieuw.</string>
+    <string name="pin_created_success">PIN succesvol aangemaakt!</string>
+    <string name="enter_pin">PIN invoeren</string>
+    <string name="enter_pin_to_unlock">PIN invoeren om te ontgrendelen</string>
+
+    <!-- Calculator -->
+    <string name="calculator_hint">Rekenmachine-modus - Voer geheime code in om toegang te krijgen tot de kluis</string>
+
+    <!-- Vault Home -->
+    <string name="vault_title">Mijn Kluis</string>
+    <string name="no_files">Geen bestanden in kluis</string>
+    <string name="no_files_desc">Tik op + om foto\'s of video\'s toe te voegen</string>
+    <string name="add_files">Bestanden toevoegen</string>
+    <string name="select_images">Afbeeldingen selecteren</string>
+    <string name="select_videos">Video\'s selecteren</string>
+    <string name="items_selected">%1$d geselecteerd</string>
+
+    <!-- Settings -->
+    <string name="settings">Instellingen</string>
+    <string name="change_pin">PIN wijzigen</string>
+    <string name="biometric_auth">Vingerafdruk ontgrendeling</string>
+    <string name="auto_lock">Automatische vergrendeling</string>
+    <string name="theme">Thema</string>
+    <string name="intruder_selfie">Indringer Selfie</string>
+    <string name="about">Over</string>
+    <string name="clear_cache">Cache wissen</string>
+    <string name="backup_restore">Back-up en herstel</string>
+
+    <!-- Menu Items -->
+    <string name="menu_settings">Instellingen</string>
+    <string name="menu_select">Selecteren</string>
+    <string name="menu_sort">Sorteren</string>
+    <string name="menu_search">Zoeken</string>
+
+    <!-- Actions -->
+    <string name="delete">Verwijderen</string>
+    <string name="share">Delen</string>
+    <string name="restore">Herstellen naar galerij</string>
+    <string name="cancel">Annuleren</string>
+    <string name="ok">OK</string>
+    <string name="confirm">Bevestigen</string>
+
+    <!-- Dialogs -->
+    <string name="delete_confirm_title">Bestanden verwijderen?</string>
+    <string name="delete_confirm_message">Weet u zeker dat u %1$d bestand(en) wilt verwijderen?</string>
+    <string name="restore_confirm_title">Bestanden herstellen?</string>
+    <string name="restore_confirm_message">Bestanden worden hersteld naar uw galerij</string>
+
+    <!-- Permissions -->
+    <string name="permission_storage_required">Opslagtoestemming is vereist om toegang te krijgen tot bestanden</string>
+    <string name="permission_camera_required">Cameratoestemming is vereist voor indringer-selfie</string>
+
+    <!-- Messages -->
+    <string name="locking_files">Bestanden worden versleuteld…</string>
+    <string name="unlocking_files">Bestanden worden ontsleuteld…</string>
+    <string name="files_locked_success">%1$d bestand(en) succesvol vergrendeld</string>
+    <string name="files_deleted_success">%1$d bestand(en) succesvol verwijderd</string>
+    <string name="error_occurred">Er is een fout opgetreden. Probeer het opnieuw.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back_button">Terug</string>
+    <string name="cd_menu_button">Menu</string>
+    <string name="cd_add_button">Bestanden toevoegen</string>
+    <string name="cd_image_thumbnail">Miniatuurafbeelding</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">Taal selecteren</string>
+    <string name="choose_language">Kies uw taal</string>
+    <string name="language_subtitle">Selecteer uw voorkeurstaal voor de app</string>
+    <string name="search_language">Zoektaal…</string>
+    <string name="apply_language">Toepassen</string>
+    <string name="language_flag">Taalvlag</string>
+    <string name="language_changed">Taal succesvol gewijzigd</string>
+    <string name="select_language_prompt">Selecteer een taal</string>
+    <string name="select_theme">Select Theme</string>
+</resources>

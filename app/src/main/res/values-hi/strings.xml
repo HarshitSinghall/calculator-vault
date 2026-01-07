@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name" translatable="false">Calculator Vault</string>
+    <string name="app_tagline">Your Privacy, Secured</string>
+    <string name="version_info">Version 1.0.0</string>
+    <string name="app_logo">App Logo</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Welcome to Calculator Vault</string>
+    <string name="onboarding_desc_1">Hide your private photos, videos, and files behind a working calculator interface</string>
+
+    <string name="onboarding_title_2">Military-Grade Security</string>
+    <string name="onboarding_desc_2">Your files are encrypted with AES-256 encryption, ensuring maximum security</string>
+
+    <string name="onboarding_title_3">Disguised as Calculator</string>
+    <string name="onboarding_desc_3">Nobody will suspect its a vault. It works as a real calculator too!</string>
+
+    <string name="onboarding_title_4">Complete Privacy</string>
+    <string name="onboarding_desc_4">Take photos, lock files, and keep everything private with PIN or fingerprint protection</string>
+
+    <string name="btn_next">Next</string>
+    <string name="btn_skip">Skip</string>
+    <string name="btn_get_started">Get Started</string>
+
+    <!-- PIN Setup -->
+    <string name="setup_pin_title">Create Your PIN</string>
+    <string name="setup_pin_subtitle">Choose a 4-digit PIN to secure your vault</string>
+    <string name="confirm_pin_title">Confirm Your PIN</string>
+    <string name="confirm_pin_subtitle">Enter your PIN again to confirm</string>
+    <string name="pin_mismatch">PINs dont match. Please try again.</string>
+    <string name="pin_created_success">PIN created successfully!</string>
+    <string name="enter_pin">Enter PIN</string>
+    <string name="enter_pin_to_unlock">Enter PIN to unlock</string>
+
+    <!-- Calculator -->
+    <string name="calculator_hint">Calculator mode - Enter secret code to access vault</string>
+
+    <!-- Vault Home -->
+    <string name="vault_title">My Vault</string>
+    <string name="no_files">No files in vault</string>
+    <string name="no_files_desc">Tap + to add photos or videos</string>
+    <string name="add_files">Add Files</string>
+    <string name="select_images">Select Images</string>
+    <string name="select_videos">Select Videos</string>
+    <string name="items_selected">%1$d selected</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="change_pin">Change PIN</string>
+    <string name="biometric_auth">Fingerprint Unlock</string>
+    <string name="auto_lock">Auto Lock</string>
+    <string name="theme">Theme</string>
+    <string name="intruder_selfie">Intruder Selfie</string>
+    <string name="about">About</string>
+    <string name="clear_cache">Clear Cache</string>
+    <string name="backup_restore">Backup and Restore</string>
+
+    <!-- Menu Items -->
+    <string name="menu_settings">Settings</string>
+    <string name="menu_select">Select</string>
+    <string name="menu_sort">Sort</string>
+    <string name="menu_search">Search</string>
+
+    <!-- Actions -->
+    <string name="delete">Delete</string>
+    <string name="share">Share</string>
+    <string name="restore">Restore to Gallery</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="confirm">Confirm</string>
+
+    <!-- Dialogs -->
+    <string name="delete_confirm_title">Delete Files?</string>
+    <string name="delete_confirm_message">Are you sure you want to delete %1$d file(s)?</string>
+    <string name="restore_confirm_title">Restore Files?</string>
+    <string name="restore_confirm_message">Files will be restored to your gallery</string>
+
+    <!-- Permissions -->
+    <string name="permission_storage_required">Storage permission is required to access files</string>
+    <string name="permission_camera_required">Camera permission is required for intruder selfie</string>
+
+    <!-- Messages -->
+    <string name="locking_files">Encrypting files…</string>
+    <string name="unlocking_files">Decrypting files…</string>
+    <string name="files_locked_success">%1$d file(s) locked successfully</string>
+    <string name="files_deleted_success">%1$d file(s) deleted successfully</string>
+    <string name="error_occurred">An error occurred. Please try again.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back_button">Back</string>
+    <string name="cd_menu_button">Menu</string>
+    <string name="cd_add_button">Add files</string>
+    <string name="cd_image_thumbnail">Image thumbnail</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">Select Language</string>
+    <string name="choose_language">Choose Your Language</string>
+    <string name="language_subtitle">Select your preferred language for the app</string>
+    <string name="search_language">Search language…</string>
+    <string name="apply_language">Apply</string>
+    <string name="language_flag">Language flag</string>
+    <string name="language_changed">Language changed successfully</string>
+    <string name="select_language_prompt">Please select a language</string>
+    <string name="select_theme">Select Theme</string>
+</resources>

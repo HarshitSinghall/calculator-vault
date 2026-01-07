@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name" translatable="false">Calculator Vault</string>
+    <string name="app_tagline">আপনার গোপনীয়তা, সুরক্ষিত</string>
+    <string name="version_info">সংস্করণ 1.0.0</string>
+    <string name="app_logo">অ্যাপ লোগো</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Calculator Vault-এ স্বাগতম</string>
+    <string name="onboarding_desc_1">আপনার ব্যক্তিগত ছবি, ভিডিও এবং ফাইলগুলি একটি কার্যকরী ক্যালকুলেটর ইন্টারফেসের পিছনে লুকান</string>
+
+    <string name="onboarding_title_2">সামরিক-গ্রেড নিরাপত্তা</string>
+    <string name="onboarding_desc_2">আপনার ফাইলগুলি AES-256 এনক্রিপশন দিয়ে এনক্রিপ্ট করা হয়েছে, সর্বোচ্চ নিরাপত্তা নিশ্চিত করে</string>
+
+    <string name="onboarding_title_3">ক্যালকুলেটর হিসাবে ছদ্মবেশী</string>
+    <string name="onboarding_desc_3">কেউ এটিকে একটি ভল্ট বলে সন্দেহ করবে না। এটি একটি আসল ক্যালকুলেটর হিসাবেও কাজ করে!</string>
+
+    <string name="onboarding_title_4">সম্পূর্ণ গোপনীয়তা</string>
+    <string name="onboarding_desc_4">ছবি তুলুন, ফাইল লক করুন এবং PIN বা ফিঙ্গারপ্রিন্ট সুরক্ষা সহ সবকিছু ব্যক্তিগত রাখুন</string>
+
+    <string name="btn_next">পরবর্তী</string>
+    <string name="btn_skip">এড়িয়ে যান</string>
+    <string name="btn_get_started">শুরু করুন</string>
+
+    <!-- PIN Setup -->
+    <string name="setup_pin_title">আপনার PIN তৈরি করুন</string>
+    <string name="setup_pin_subtitle">আপনার ভল্ট সুরক্ষিত করতে একটি 4-সংখ্যার PIN চয়ন করুন</string>
+    <string name="confirm_pin_title">আপনার PIN নিশ্চিত করুন</string>
+    <string name="confirm_pin_subtitle">নিশ্চিত করতে আপনার PIN আবার প্রবেশ করান</string>
+    <string name="pin_mismatch">PINs মেলে না। অনুগ্রহ করে আবার চেষ্টা করুন।</string>
+    <string name="pin_created_success">PIN সফলভাবে তৈরি হয়েছে!</string>
+    <string name="enter_pin">PIN প্রবেশ করান</string>
+    <string name="enter_pin_to_unlock">আনলক করতে PIN প্রবেশ করান</string>
+
+    <!-- Calculator -->
+    <string name="calculator_hint">ক্যালকুলেটর মোড - ভল্টে অ্যাক্সেস করতে গোপন কোড প্রবেশ করান</string>
+
+    <!-- Vault Home -->
+    <string name="vault_title">আমার ভল্ট</string>
+    <string name="no_files">ভল্টে কোনো ফাইল নেই</string>
+    <string name="no_files_desc">ছবি বা ভিডিও যোগ করতে + এ ট্যাপ করুন</string>
+    <string name="add_files">ফাইল যোগ করুন</string>
+    <string name="select_images">ছবি নির্বাচন করুন</string>
+    <string name="select_videos">ভিডিও নির্বাচন করুন</string>
+    <string name="items_selected">%1$d নির্বাচিত</string>
+
+    <!-- Settings -->
+    <string name="settings">সেটিংস</string>
+    <string name="change_pin">PIN পরিবর্তন করুন</string>
+    <string name="biometric_auth">ফিঙ্গারপ্রিন্ট আনলক</string>
+    <string name="auto_lock">স্বয়ংক্রিয় লক</string>
+    <string name="theme">থিম</string>
+    <string name="intruder_selfie">অনুপ্রবেশকারী সেলফি</string>
+    <string name="about">সম্পর্কে</string>
+    <string name="clear_cache">ক্যাশ পরিষ্কার করুন</string>
+    <string name="backup_restore">ব্যাকআপ এবং পুনরুদ্ধার</string>
+
+    <!-- Menu Items -->
+    <string name="menu_settings">সেটিংস</string>
+    <string name="menu_select">নির্বাচন করুন</string>
+    <string name="menu_sort">সাজান</string>
+    <string name="menu_search">অনুসন্ধান</string>
+
+    <!-- Actions -->
+    <string name="delete">মুছুন</string>
+    <string name="share">শেয়ার করুন</string>
+    <string name="restore">গ্যালারিতে পুনরুদ্ধার করুন</string>
+    <string name="cancel">বাতিল করুন</string>
+    <string name="ok">ঠিক আছে</string>
+    <string name="confirm">নিশ্চিত করুন</string>
+
+    <!-- Dialogs -->
+    <string name="delete_confirm_title">ফাইল মুছুন?</string>
+    <string name="delete_confirm_message">আপনি কি নিশ্চিত যে আপনি %1$dটি ফাইল মুছতে চান?</string>
+    <string name="restore_confirm_title">ফাইল পুনরুদ্ধার করুন?</string>
+    <string name="restore_confirm_message">ফাইলগুলি আপনার গ্যালারিতে পুনরুদ্ধার করা হবে</string>
+
+    <!-- Permissions -->
+    <string name="permission_storage_required">ফাইল অ্যাক্সেস করার জন্য স্টোরেজ অনুমতি প্রয়োজন</string>
+    <string name="permission_camera_required">অনুপ্রবেশকারী সেলফির জন্য ক্যামেরা অনুমতি প্রয়োজন</string>
+
+    <!-- Messages -->
+    <string name="locking_files">ফাইল এনক্রিপ্ট করা হচ্ছে…</string>
+    <string name="unlocking_files">ফাইল ডিক্রিপ্ট করা হচ্ছে…</string>
+    <string name="files_locked_success">%1$dটি ফাইল সফলভাবে লক করা হয়েছে</string>
+    <string name="files_deleted_success">%1$dটি ফাইল সফলভাবে মুছে ফেলা হয়েছে</string>
+    <string name="error_occurred">একটি ত্রুটি ঘটেছে। অনুগ্রহ করে আবার চেষ্টা করুন।</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back_button">পিছনে</string>
+    <string name="cd_menu_button">মেনু</string>
+    <string name="cd_add_button">ফাইল যোগ করুন</string>
+    <string name="cd_image_thumbnail">ছবির থাম্বনেইল</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">ভাষা নির্বাচন করুন</string>
+    <string name="choose_language">আপনার ভাষা চয়ন করুন</string>
+    <string name="language_subtitle">অ্যাপটির জন্য আপনার পছন্দের ভাষা নির্বাচন করুন</string>
+    <string name="search_language">ভাষা অনুসন্ধান করুন…</string>
+    <string name="apply_language">প্রয়োগ করুন</string>
+    <string name="language_flag">ভাষা পতাকা</string>
+    <string name="language_changed">ভাষা সফলভাবে পরিবর্তন হয়েছে</string>
+    <string name="select_language_prompt">অনুগ্রহ করে একটি ভাষা নির্বাচন করুন</string>
+    <string name="select_theme">Select Theme</string>
+</resources>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name" translatable="false">Calculator Vault</string>
+    <string name="app_tagline">Gizliliğiniz Güvende</string>
+    <string name="version_info">Sürüm 1.0.0</string>
+    <string name="app_logo">Uygulama Logosu</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Calculator Vault\'a Hoş Geldiniz</string>
+    <string name="onboarding_desc_1">Özel fotoğraf, video ve dosyalarınızı çalışan bir hesap makinesi arayüzünün arkasına gizleyin</string>
+
+    <string name="onboarding_title_2">Askeri Düzeyde Güvenlik</string>
+    <string name="onboarding_desc_2">Dosyalarınız AES-256 şifrelemesi ile şifrelenerek maksimum güvenlik sağlanır</string>
+
+    <string name="onboarding_title_3">Hesap Makinesi Kılığına Girmiş</string>
+    <string name="onboarding_desc_3">Kimse bunun bir kasa olduğundan şüphelenmeyecek. Gerçek bir hesap makinesi gibi de çalışır!</string>
+
+    <string name="onboarding_title_4">Tam Gizlilik</string>
+    <string name="onboarding_desc_4">PIN veya parmak izi koruması ile fotoğraf çekin, dosyaları kilitleyin ve her şeyi özel tutun</string>
+
+    <string name="btn_next">İleri</string>
+    <string name="btn_skip">Atla</string>
+    <string name="btn_get_started">Başla</string>
+
+    <!-- PIN Setup -->
+    <string name="setup_pin_title">PIN\'inizi Oluşturun</string>
+    <string name="setup_pin_subtitle">Kasanızı güvence altına almak için 4 haneli bir PIN seçin</string>
+    <string name="confirm_pin_title">PIN\'inizi Onaylayın</string>
+    <string name="confirm_pin_subtitle">Onaylamak için PIN\'inizi tekrar girin</string>
+    <string name="pin_mismatch">PIN\'ler eşleşmiyor. Lütfen tekrar deneyin.</string>
+    <string name="pin_created_success">PIN başarıyla oluşturuldu!</string>
+    <string name="enter_pin">PIN Girin</string>
+    <string name="enter_pin_to_unlock">Kilidi açmak için PIN girin</string>
+
+    <!-- Calculator -->
+    <string name="calculator_hint">Hesap makinesi modu - Kasaya erişmek için gizli kodu girin</string>
+
+    <!-- Vault Home -->
+    <string name="vault_title">Kasam</string>
+    <string name="no_files">Kasada dosya yok</string>
+    <string name="no_files_desc">Fotoğraf veya video eklemek için + tuşuna dokunun</string>
+    <string name="add_files">Dosya Ekle</string>
+    <string name="select_images">Görsel Seç</string>
+    <string name="select_videos">Video Seç</string>
+    <string name="items_selected">%1$d seçili</string>
+
+    <!-- Settings -->
+    <string name="settings">Ayarlar</string>
+    <string name="change_pin">PIN Değiştir</string>
+    <string name="biometric_auth">Parmak İzi Kilidi</string>
+    <string name="auto_lock">Otomatik Kilitleme</string>
+    <string name="theme">Tema</string>
+    <string name="intruder_selfie">Davetsiz Misafir Selfie</string>
+    <string name="about">Hakkında</string>
+    <string name="clear_cache">Önbelleği Temizle</string>
+    <string name="backup_restore">Yedekle ve Geri Yükle</string>
+
+    <!-- Menu Items -->
+    <string name="menu_settings">Ayarlar</string>
+    <string name="menu_select">Seç</string>
+    <string name="menu_sort">Sırala</string>
+    <string name="menu_search">Ara</string>
+
+    <!-- Actions -->
+    <string name="delete">Sil</string>
+    <string name="share">Paylaş</string>
+    <string name="restore">Galeriye Geri Yükle</string>
+    <string name="cancel">İptal</string>
+    <string name="ok">Tamam</string>
+    <string name="confirm">Onayla</string>
+
+    <!-- Dialogs -->
+    <string name="delete_confirm_title">Dosyaları Sil?</string>
+    <string name="delete_confirm_message">%1$d dosya(ları) silmek istediğinizden emin misiniz?</string>
+    <string name="restore_confirm_title">Dosyaları Geri Yükle?</string>
+    <string name="restore_confirm_message">Dosyalar galerinize geri yüklenecek</string>
+
+    <!-- Permissions -->
+    <string name="permission_storage_required">Dosyalara erişmek için depolama izni gereklidir</string>
+    <string name="permission_camera_required">Davetsiz misafir selfiesi için kamera izni gereklidir</string>
+
+    <!-- Messages -->
+    <string name="locking_files">Dosyalar şifreleniyor…</string>
+    <string name="unlocking_files">Dosyalar çözülüyor…</string>
+    <string name="files_locked_success">%1$d dosya(ları) başarıyla kilitlendi</string>
+    <string name="files_deleted_success">%1$d dosya(ları) başarıyla silindi</string>
+    <string name="error_occurred">Bir hata oluştu. Lütfen tekrar deneyin.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back_button">Geri</string>
+    <string name="cd_menu_button">Menü</string>
+    <string name="cd_add_button">Dosya ekle</string>
+    <string name="cd_image_thumbnail">Görsel küçük resmi</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">Dil Seç</string>
+    <string name="choose_language">Dilinizi Seçin</string>
+    <string name="language_subtitle">Uygulama için tercih ettiğiniz dili seçin</string>
+    <string name="search_language">Dil ara…</string>
+    <string name="apply_language">Uygula</string>
+    <string name="language_flag">Dil bayrağı</string>
+    <string name="language_changed">Dil başarıyla değiştirildi</string>
+    <string name="select_language_prompt">Lütfen bir dil seçin</string>
+    <string name="select_theme">Select Theme</string>
+</resources>

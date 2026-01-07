@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name" translatable="false">Calculator Vault</string>
+    <string name="app_tagline">あなたのプライバシー、保護されています</string>
+    <string name="version_info">バージョン 1.0.0</string>
+    <string name="app_logo">アプリアイコン</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Calculator Vaultへようこそ</string>
+    <string name="onboarding_desc_1">機能する電卓インターフェースの裏にプライベートな写真、動画、ファイルを隠します</string>
+
+    <string name="onboarding_title_2">軍事レベルのセキュリティ</string>
+    <string name="onboarding_desc_2">ファイルはAES-256暗号化で暗号化され、最大限のセキュリティを確保します</string>
+
+    <string name="onboarding_title_3">電卓に偽装</string>
+    <string name="onboarding_desc_3">誰もそれが金庫だとは疑いません。本物の電卓としても機能します！</string>
+
+    <string name="onboarding_title_4">完全なプライバシー</string>
+    <string name="onboarding_desc_4">写真撮影、ファイルのロック、PINまたは指紋保護によりすべてをプライベートに保ちます</string>
+
+    <string name="btn_next">次へ</string>
+    <string name="btn_skip">スキップ</string>
+    <string name="btn_get_started">始める</string>
+
+    <!-- PIN Setup -->
+    <string name="setup_pin_title">PINを作成</string>
+    <string name="setup_pin_subtitle">金庫を保護するために4桁のPINを選択してください</string>
+    <string name="confirm_pin_title">PINを確認</string>
+    <string name="confirm_pin_subtitle">確認のためにPINをもう一度入力してください</string>
+    <string name="pin_mismatch">PINが一致しません。もう一度お試しください。</string>
+    <string name="pin_created_success">PINが正常に作成されました！</string>
+    <string name="enter_pin">PINを入力</string>
+    <string name="enter_pin_to_unlock">ロック解除のためにPINを入力</string>
+
+    <!-- Calculator -->
+    <string name="calculator_hint">電卓モード - 金庫にアクセスするには秘密コードを入力してください</string>
+
+    <!-- Vault Home -->
+    <string name="vault_title">マイ金庫</string>
+    <string name="no_files">金庫にファイルはありません</string>
+    <string name="no_files_desc">+をタップして写真や動画を追加します</string>
+    <string name="add_files">ファイルを追加</string>
+    <string name="select_images">画像を選択</string>
+    <string name="select_videos">動画を選択</string>
+    <string name="items_selected">%1$d個選択済み</string>
+
+    <!-- Settings -->
+    <string name="settings">設定</string>
+    <string name="change_pin">PINを変更</string>
+    <string name="biometric_auth">指紋認証によるロック解除</string>
+    <string name="auto_lock">自動ロック</string>
+    <string name="theme">テーマ</string>
+    <string name="intruder_selfie">侵入者セルフィー</string>
+    <string name="about">について</string>
+    <string name="clear_cache">キャッシュをクリア</string>
+    <string name="backup_restore">バックアップと復元</string>
+
+    <!-- Menu Items -->
+    <string name="menu_settings">設定</string>
+    <string name="menu_select">選択</string>
+    <string name="menu_sort">並べ替え</string>
+    <string name="menu_search">検索</string>
+
+    <!-- Actions -->
+    <string name="delete">削除</string>
+    <string name="share">共有</string>
+    <string name="restore">ギャラリーに復元</string>
+    <string name="cancel">キャンセル</string>
+    <string name="ok">OK</string>
+    <string name="confirm">確認</string>
+
+    <!-- Dialogs -->
+    <string name="delete_confirm_title">ファイルを削除しますか？</string>
+    <string name="delete_confirm_message">%1$d個のファイルを削除してもよろしいですか？</string>
+    <string name="restore_confirm_title">ファイルを復元しますか？</string>
+    <string name="restore_confirm_message">ファイルはギャラリーに復元されます</string>
+
+    <!-- Permissions -->
+    <string name="permission_storage_required">ファイルにアクセスするにはストレージ権限が必要です</string>
+    <string name="permission_camera_required">侵入者セルフィーにはカメラ権限が必要です</string>
+
+    <!-- Messages -->
+    <string name="locking_files">ファイルを暗号化中…</string>
+    <string name="unlocking_files">ファイルを復号化中…</string>
+    <string name="files_locked_success">%1$d個のファイルが正常にロックされました</string>
+    <string name="files_deleted_success">%1$d個のファイルが正常に削除されました</string>
+    <string name="error_occurred">エラーが発生しました。もう一度お試しください。</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back_button">戻る</string>
+    <string name="cd_menu_button">メニュー</string>
+    <string name="cd_add_button">ファイルを追加</string>
+    <string name="cd_image_thumbnail">画像のサムネイル</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">言語を選択</string>
+    <string name="choose_language">言語を選択してください</string>
+    <string name="language_subtitle">アプリの優先言語を選択してください</string>
+    <string name="search_language">言語を検索…</string>
+    <string name="apply_language">適用</string>
+    <string name="language_flag">言語フラグ</string>
+    <string name="language_changed">言語が正常に変更されました</string>
+    <string name="select_language_prompt">言語を選択してください</string>
+    <string name="select_theme">Select Theme</string>
+</resources>

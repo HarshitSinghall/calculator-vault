@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Calculator Vault</string>
+    <string name="app_tagline" translatable="false">Your Privacy, Secured</string>
+    <string name="version_info" translatable="false">Version 1.0.0</string>
+    <string name="app_logo" translatable="false">App Logo</string>
+
+    <string name="accessibility_service_description" translatable="false">This service is used to detect when locked apps are opened and display the lock screen. It does not collect or transmit any personal data.</string>
+
+    <string name="onboarding_title_1" translatable="false">Welcome to Calculator Vault</string>
+    <string name="onboarding_desc_1" translatable="false">Hide your private photos, videos, and files behind a working calculator interface</string>
+
+    <string name="onboarding_title_2" translatable="false">Military-Grade Security</string>
+    <string name="onboarding_desc_2" translatable="false">Your files are encrypted with AES-256 encryption, ensuring maximum security</string>
+
+    <string name="onboarding_title_3" translatable="false">Disguised as Calculator</string>
+    <string name="onboarding_desc_3" translatable="false">Nobody will suspect it\'s a vault. It works as a real calculator too!</string>
+
+    <string name="onboarding_title_4" translatable="false">Complete Privacy</string>
+    <string name="onboarding_desc_4" translatable="false">Take photos, lock files, and keep everything private with PIN or fingerprint protection</string>
+
+    <string name="btn_next" translatable="false">Next</string>
+    <string name="btn_skip" translatable="false">Skip</string>
+    <string name="btn_get_started" translatable="false">Get Started</string>
+
+    <string name="setup_pin_title" translatable="false">Create Your PIN</string>
+    <string name="setup_pin_subtitle" translatable="false">Choose a 4-digit PIN to secure your vault</string>
+    <string name="confirm_pin_title" translatable="false">Confirm Your PIN</string>
+    <string name="confirm_pin_subtitle" translatable="false">Enter your PIN again to confirm</string>
+    <string name="pin_mismatch" translatable="false">PINs don\'t match. Please try again.</string>
+    <string name="pin_created_success" translatable="false">PIN created successfully!</string>
+    <string name="enter_pin" translatable="false">Enter PIN</string>
+    <string name="enter_pin_to_unlock" translatable="false">Enter PIN to unlock</string>
+
+    <string name="calculator_hint" translatable="false">Calculator mode - Enter secret code to access vault</string>
+
+    <string name="vault_title" translatable="false">My Vault</string>
+    <string name="no_files" translatable="false">No files in vault</string>
+    <string name="no_files_desc" translatable="false">Tap + to add photos or videos</string>
+    <string name="add_files" translatable="false">Add Files</string>
+    <string name="select_images" translatable="false">Select Images</string>
+    <string name="select_videos" translatable="false">Select Videos</string>
+    <string name="items_selected" translatable="false">%1$d selected</string>
+
+    <string name="settings" translatable="false">Settings</string>
+    <string name="change_pin" translatable="false">Change PIN</string>
+    <string name="biometric_auth" translatable="false">Fingerprint Unlock</string>
+    <string name="auto_lock" translatable="false">Auto Lock</string>
+    <string name="theme" translatable="false">Theme</string>
+    <string name="intruder_selfie" translatable="false">Intruder Selfie</string>
+    <string name="about" translatable="false">About</string>
+    <string name="clear_cache" translatable="false">Clear Cache</string>
+    <string name="backup_restore" translatable="false">Backup &amp; Restore</string>
+
+    <string name="menu_settings" translatable="false">Settings</string>
+    <string name="menu_select" translatable="false">Select</string>
+    <string name="menu_sort" translatable="false">Sort</string>
+    <string name="menu_search" translatable="false">Search</string>
+
+    <string name="delete" translatable="false">Delete</string>
+    <string name="share" translatable="false">Share</string>
+    <string name="restore" translatable="false">Restore to Gallery</string>
+    <string name="cancel" translatable="false">Cancel</string>
+    <string name="ok" translatable="false">OK</string>
+    <string name="confirm" translatable="false">Confirm</string>
+
+    <string name="delete_confirm_title" translatable="false">Delete Files?</string>
+    <string name="delete_confirm_message" translatable="false">Are you sure you want to delete %1$d file(s)?</string>
+    <string name="restore_confirm_title" translatable="false">Restore Files?</string>
+    <string name="restore_confirm_message" translatable="false">Files will be restored to your gallery</string>
+
+    <string name="permission_storage_required" translatable="false">Storage permission is required to access files</string>
+    <string name="permission_camera_required" translatable="false">Camera permission is required for intruder selfie</string>
+
+    <string name="locking_files" translatable="false">Encrypting files…</string>
+    <string name="unlocking_files" translatable="false">Decrypting files…</string>
+    <string name="files_locked_success" translatable="false">%1$d file(s) locked successfully</string>
+    <string name="files_deleted_success" translatable="false">%1$d file(s) deleted successfully</string>
+    <string name="error_occurred" translatable="false">An error occurred. Please try again.</string>
+
+    <string name="cd_back_button" translatable="false">Back</string>
+    <string name="cd_menu_button" translatable="false">Menu</string>
+    <string name="cd_add_button" translatable="false">Add files</string>
+    <string name="cd_image_thumbnail" translatable="false">Image thumbnail</string>
+
+    <string name="select_language" translatable="false">Select Language</string>
+    <string name="choose_language" translatable="false">Choose Your Language</string>
+    <string name="language_subtitle" translatable="false">Select your preferred language for the app</string>
+    <string name="search_language" translatable="false">Search language…</string>
+    <string name="apply_language" translatable="false">Apply</string>
+    <string name="language_flag" translatable="false">Language flag</string>
+    <string name="language_changed" translatable="false">Language changed successfully</string>
+    <string name="select_language_prompt" translatable="false">Please select a language</string>
+
+    <string name="select_theme" translatable="false">Select Theme</string>
+    <string name="choose_theme" translatable="false">Choose Your Theme</string>
+    <string name="theme_subtitle" translatable="false">Customize your app appearance</string>
+    <string name="apply_theme" translatable="false">Apply Theme</string>
+    <string name="theme_changed" translatable="false">Theme changed successfully</string>
+    <string name="premium" translatable="false">Premium</string>
+    <string name="selected" translatable="false">Selected</string>
+    <string name="theme_preview" translatable="false">Theme Preview</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

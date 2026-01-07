@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name" translatable="false">Calculator Vault</string>
+    <string name="app_tagline">Ihre Privatsphäre, gesichert</string>
+    <string name="version_info">Version 1.0.0</string>
+    <string name="app_logo">App-Logo</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Willkommen bei Calculator Vault</string>
+    <string name="onboarding_desc_1">Verstecken Sie Ihre privaten Fotos, Videos und Dateien hinter einer funktionierenden Taschenrechneroberfläche</string>
+
+    <string name="onboarding_title_2">Militärische Sicherheit</string>
+    <string name="onboarding_desc_2">Ihre Dateien werden mit AES-256-Verschlüsselung verschlüsselt, um maximale Sicherheit zu gewährleisten</string>
+
+    <string name="onboarding_title_3">Als Taschenrechner getarnt</string>
+    <string name="onboarding_desc_3">Niemand wird vermuten, dass es sich um einen Tresor handelt. Es funktioniert auch als echter Taschenrechner!</string>
+
+    <string name="onboarding_title_4">Vollständige Privatsphäre</string>
+    <string name="onboarding_desc_4">Machen Sie Fotos, sperren Sie Dateien und halten Sie alles privat mit PIN- oder Fingerabdruckschutz</string>
+
+    <string name="btn_next">Weiter</string>
+    <string name="btn_skip">Überspringen</string>
+    <string name="btn_get_started">Los geht\'s</string>
+
+    <!-- PIN Setup -->
+    <string name="setup_pin_title">Erstellen Sie Ihren PIN</string>
+    <string name="setup_pin_subtitle">Wählen Sie einen 4-stelligen PIN, um Ihren Tresor zu sichern</string>
+    <string name="confirm_pin_title">Bestätigen Sie Ihren PIN</string>
+    <string name="confirm_pin_subtitle">Geben Sie Ihren PIN erneut ein, um zu bestätigen</string>
+    <string name="pin_mismatch">PINs stimmen nicht überein. Bitte versuchen Sie es erneut.</string>
+    <string name="pin_created_success">PIN erfolgreich erstellt!</string>
+    <string name="enter_pin">PIN eingeben</string>
+    <string name="enter_pin_to_unlock">PIN eingeben zum Entsperren</string>
+
+    <!-- Calculator -->
+    <string name="calculator_hint">Taschenrechner-Modus - Geben Sie den Geheimcode ein, um auf den Tresor zuzugreifen</string>
+
+    <!-- Vault Home -->
+    <string name="vault_title">Mein Tresor</string>
+    <string name="no_files">Keine Dateien im Tresor</string>
+    <string name="no_files_desc">Tippen Sie auf + um Fotos oder Videos hinzuzufügen</string>
+    <string name="add_files">Dateien hinzufügen</string>
+    <string name="select_images">Bilder auswählen</string>
+    <string name="select_videos">Videos auswählen</string>
+    <string name="items_selected">%1$d ausgewählt</string>
+
+    <!-- Settings -->
+    <string name="settings">Einstellungen</string>
+    <string name="change_pin">PIN ändern</string>
+    <string name="biometric_auth">Fingerabdruck-Entsperrung</string>
+    <string name="auto_lock">Automatische Sperre</string>
+    <string name="theme">Thema</string>
+    <string name="intruder_selfie">Einbrecher-Selfie</string>
+    <string name="about">Über</string>
+    <string name="clear_cache">Cache leeren</string>
+    <string name="backup_restore">Sicherung und Wiederherstellung</string>
+
+    <!-- Menu Items -->
+    <string name="menu_settings">Einstellungen</string>
+    <string name="menu_select">Auswählen</string>
+    <string name="menu_sort">Sortieren</string>
+    <string name="menu_search">Suchen</string>
+
+    <!-- Actions -->
+    <string name="delete">Löschen</string>
+    <string name="share">Teilen</string>
+    <string name="restore">In Galerie wiederherstellen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="ok">OK</string>
+    <string name="confirm">Bestätigen</string>
+
+    <!-- Dialogs -->
+    <string name="delete_confirm_title">Dateien löschen?</string>
+    <string name="delete_confirm_message">Möchten Sie wirklich %1$d Datei(en) löschen?</string>
+    <string name="restore_confirm_title">Dateien wiederherstellen?</string>
+    <string name="restore_confirm_message">Dateien werden in Ihre Galerie wiederhergestellt</string>
+
+    <!-- Permissions -->
+    <string name="permission_storage_required">Speicherberechtigung ist erforderlich, um auf Dateien zuzugreifen</string>
+    <string name="permission_camera_required">Kameraberechtigung ist für Einbrecher-Selfie erforderlich</string>
+
+    <!-- Messages -->
+    <string name="locking_files">Dateien werden verschlüsselt…</string>
+    <string name="unlocking_files">Dateien werden entschlüsselt…</string>
+    <string name="files_locked_success">%1$d Datei(en) erfolgreich gesperrt</string>
+    <string name="files_deleted_success">%1$d Datei(en) erfolgreich gelöscht</string>
+    <string name="error_occurred">Ein Fehler ist aufgetreten. Bitte versuchen Sie es erneut.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back_button">Zurück</string>
+    <string name="cd_menu_button">Menü</string>
+    <string name="cd_add_button">Dateien hinzufügen</string>
+    <string name="cd_image_thumbnail">Bild-Miniaturansicht</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">Sprache auswählen</string>
+    <string name="choose_language">Wählen Sie Ihre Sprache</string>
+    <string name="language_subtitle">Wählen Sie Ihre bevorzugte Sprache für die App</string>
+    <string name="search_language">Sprache suchen…</string>
+    <string name="apply_language">Anwenden</string>
+    <string name="language_flag">Sprachflagge</string>
+    <string name="language_changed">Sprache erfolgreich geändert</string>
+    <string name="select_language_prompt">Bitte wählen Sie eine Sprache aus</string>
+    <string name="select_theme">Select Theme</string>
+</resources>

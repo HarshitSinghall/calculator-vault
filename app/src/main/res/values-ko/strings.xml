@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name" translatable="false">Calculator Vault</string>
+    <string name="app_tagline">귀하의 프라이버시, 안전하게 보호됩니다</string>
+    <string name="version_info">버전 1.0.0</string>
+    <string name="app_logo">앱 로고</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Calculator Vault에 오신 것을 환영합니다</string>
+    <string name="onboarding_desc_1">작동하는 계산기 인터페이스 뒤에 개인 사진, 비디오 및 파일을 숨기십시오</string>
+
+    <string name="onboarding_title_2">군사 등급 보안</string>
+    <string name="onboarding_desc_2">귀하의 파일은 AES-256 암호화로 암호화되어 최대의 보안을 보장합니다</string>
+
+    <string name="onboarding_title_3">계산기로 위장</string>
+    <string name="onboarding_desc_3">아무도 그것이 금고라고 의심하지 않을 것입니다. 실제 계산기로도 작동합니다!</string>
+
+    <string name="onboarding_title_4">완전한 프라이버시</string>
+    <string name="onboarding_desc_4">사진을 찍고, 파일을 잠그고, PIN 또는 지문 보호로 모든 것을 비공개로 유지하십시오</string>
+
+    <string name="btn_next">다음</string>
+    <string name="btn_skip">건너뛰기</string>
+    <string name="btn_get_started">시작하기</string>
+
+    <!-- PIN Setup -->
+    <string name="setup_pin_title">PIN 생성</string>
+    <string name="setup_pin_subtitle">금고를 보호하기 위해 4자리 PIN을 선택하십시오</string>
+    <string name="confirm_pin_title">PIN 확인</string>
+    <string name="confirm_pin_subtitle">확인하려면 PIN을 다시 입력하십시오</string>
+    <string name="pin_mismatch">PIN이 일치하지 않습니다. 다시 시도하십시오.</string>
+    <string name="pin_created_success">PIN이 성공적으로 생성되었습니다!</string>
+    <string name="enter_pin">PIN 입력</string>
+    <string name="enter_pin_to_unlock">잠금 해제를 위해 PIN 입력</string>
+
+    <!-- Calculator -->
+    <string name="calculator_hint">계산기 모드 - 금고에 액세스하려면 비밀 코드를 입력하십시오</string>
+
+    <!-- Vault Home -->
+    <string name="vault_title">내 금고</string>
+    <string name="no_files">금고에 파일 없음</string>
+    <string name="no_files_desc">+를 탭하여 사진 또는 비디오 추가</string>
+    <string name="add_files">파일 추가</string>
+    <string name="select_images">이미지 선택</string>
+    <string name="select_videos">비디오 선택</string>
+    <string name="items_selected">%1$d개 선택됨</string>
+
+    <!-- Settings -->
+    <string name="settings">설정</string>
+    <string name="change_pin">PIN 변경</string>
+    <string name="biometric_auth">지문 잠금 해제</string>
+    <string name="auto_lock">자동 잠금</string>
+    <string name="theme">테마</string>
+    <string name="intruder_selfie">침입자 셀카</string>
+    <string name="about">정보</string>
+    <string name="clear_cache">캐시 지우기</string>
+    <string name="backup_restore">백업 및 복원</string>
+
+    <!-- Menu Items -->
+    <string name="menu_settings">설정</string>
+    <string name="menu_select">선택</string>
+    <string name="menu_sort">정렬</string>
+    <string name="menu_search">검색</string>
+
+    <!-- Actions -->
+    <string name="delete">삭제</string>
+    <string name="share">공유</string>
+    <string name="restore">갤러리로 복원</string>
+    <string name="cancel">취소</string>
+    <string name="ok">확인</string>
+    <string name="confirm">확인</string>
+
+    <!-- Dialogs -->
+    <string name="delete_confirm_title">파일 삭제?</string>
+    <string name="delete_confirm_message">%1$d개의 파일을 삭제하시겠습니까?</string>
+    <string name="restore_confirm_title">파일 복원?</string>
+    <string name="restore_confirm_message">파일이 갤러리로 복원됩니다</string>
+
+    <!-- Permissions -->
+    <string name="permission_storage_required">파일에 액세스하려면 저장소 권한이 필요합니다</string>
+    <string name="permission_camera_required">침입자 셀카에는 카메라 권한이 필요합니다</string>
+
+    <!-- Messages -->
+    <string name="locking_files">파일 암호화 중…</string>
+    <string name="unlocking_files">파일 암호 해독 중…</string>
+    <string name="files_locked_success">%1$d개의 파일이 성공적으로 잠겼습니다</string>
+    <string name="files_deleted_success">%1$d개의 파일이 성공적으로 삭제되었습니다</string>
+    <string name="error_occurred">오류가 발생했습니다. 다시 시도하십시오.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back_button">뒤로</string>
+    <string name="cd_menu_button">메뉴</string>
+    <string name="cd_add_button">파일 추가</string>
+    <string name="cd_image_thumbnail">이미지 썸네일</string>
+
+    <!-- Language Selection -->
+    <string name="select_language">언어 선택</string>
+    <string name="choose_language">언어를 선택하십시오</string>
+    <string name="language_subtitle">앱의 선호 언어를 선택하십시오</string>
+    <string name="search_language">언어 검색…</string>
+    <string name="apply_language">적용</string>
+    <string name="language_flag">언어 플래그</string>
+    <string name="language_changed">언어가 성공적으로 변경되었습니다</string>
+    <string name="select_language_prompt">언어를 선택하십시오</string>
+    <string name="select_theme">Select Theme</string>
+</resources>
